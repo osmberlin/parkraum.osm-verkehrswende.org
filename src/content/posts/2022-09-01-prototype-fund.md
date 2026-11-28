@@ -5,7 +5,6 @@ author: Alex Seidel @Supaplex030
 menuTitle: Prototype Fund
 #canonicalUrl:
 inMenu: true
-show_toc: true
 ---
 
 Mit unserer [Parkraumanalyse für den Berliner Ortsteil Neukölln](/posts/2021-03-10-parkraumanalyse/) haben wir gezeigt, dass OSM-Daten dazu geeignet sind, präzise Analysen und Zählungen zum Parken im öffentlichen Straßenraum durchzuführen. Solche Daten werden im Zuge der Verkehrswende immer wichtiger, denn sie können eine wichtige – und derzeit meist fehlende – Planungs- und Diskussionsgrundlage für Verkehrs- und Stadtentwicklungsprozesse sein.

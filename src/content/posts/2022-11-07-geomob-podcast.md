@@ -5,7 +5,6 @@ author: Tobias Jordans @tordans
 menuTitle: Podcast (EN)
 #canonicalUrl:
 inMenu: true
-show_toc: false
 language: 'en'
 ---
 

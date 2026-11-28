@@ -5,7 +5,6 @@ author: Alex Seidel @Supaplex030
 menuTitle: Vortrag Bits&Bäume
 #canonicalUrl:
 inMenu: true
-show_toc: false
 ---
 
 Lars Lingner (gislars) und Alex Seidel (Supaplex030) haben auf der [Bits & Bäume Konferenz 2022 einen aktuellen Stand zum Parkraumprojekt](https://fahrplan22.bits-und-baeume.org/bitsundbaeume/talk/9S8MDK/) vorgestellt.

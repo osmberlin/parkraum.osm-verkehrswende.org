@@ -1,7 +1,7 @@
 ---
-import LayoutArticle from './LayoutArticle.astro'
-import clsx from 'clsx'
 import type { CollectionEntry } from 'astro:content'
+import clsx from 'clsx'
+import LayoutArticle from './LayoutArticle.astro'
 
 export type Props = CollectionEntry<'posts'>['data']
 
@@ -9,8 +9,6 @@ const { title, menuHighlight, noindex, language, pubDate, updated, author } = As
 ---
 
 <LayoutArticle title={title} menuHighlight={menuHighlight} noindex={noindex}>
-  <!-- {% if page.show_toc %}prose-h1:mt-10 {% endif %} -->
-
   <article
     class={clsx(
       'prose prose-blue',

@@ -16,6 +16,13 @@
   }
 }
 
+/* Table of contents from remark-toc (a `## Inhalt` heading in Markdown/MDX) */
+@layer components {
+  .prose h2#inhalt + ul {
+    @apply rounded-sm border border-gray-200 bg-gray-50 py-3 pr-4 pl-8 text-sm;
+  }
+}
+
 @theme {
   --z-index-1000: 1000;
 }

@@ -30,7 +30,8 @@ export default defineConfig({
   ],
   markdown: {
     processor: unified({
-      remarkPlugins: [remarkToc],
+      // Table of contents: a `## Inhalt` heading in a page gets the list of the following h2/h3.
+      remarkPlugins: [[remarkToc, { heading: 'Inhalt', maxDepth: 3, tight: true }]],
       // Link icon after each heading. `rehypeHeadingIds` runs first so the IDs (and old #links) stay the same.
       rehypePlugins: [
         rehypeHeadingIds,
