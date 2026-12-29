@@ -1,5 +1,5 @@
-import { bbox, centerOfMass } from '@turf/turf'
 import fs from 'fs'
+import { bbox, centerOfMass } from '@turf/turf'
 
 type TRawRegionExport = {
   name: string

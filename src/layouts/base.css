@@ -85,5 +85,5 @@
 
 @utility button-outline {
   /* Based on a TailwindUI Theme Button */
-  @apply inline-flex justify-center rounded-md border border-blue-300 py-[calc(--spacing(1)-1px)] px-[calc(--spacing(4)-1px)] text-base font-semibold tracking-tight text-blue-600 no-underline hover:border-blue-400 hover:bg-blue-50 focus:outline-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 active:text-blue-600/70 disabled:opacity-40 disabled:hover:border-blue-300 disabled:hover:bg-transparent;
+  @apply inline-flex justify-center rounded-md border border-blue-300 px-[calc(--spacing(4)-1px)] py-[calc(--spacing(1)-1px)] text-base font-semibold tracking-tight text-blue-600 no-underline hover:border-blue-400 hover:bg-blue-50 focus:outline-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 active:text-blue-600/70 disabled:opacity-40 disabled:hover:border-blue-300 disabled:hover:bg-transparent;
 }

@@ -19,5 +19,10 @@ export const headingAnchorIcon = {
     fill: 'currentColor',
     viewBox: '0 0 15 15',
   },
-  children: iconPaths.map((d) => ({ type: 'element', tagName: 'path', properties: { d }, children: [] })),
+  children: iconPaths.map((d) => ({
+    type: 'element',
+    tagName: 'path',
+    properties: { d },
+    children: [],
+  })),
 }
