@@ -1,26 +1,29 @@
 {
   "name": "parkraum-osm-verkehrswende-org",
-  "type": "module",
   "version": "0.0.1",
   "private": true,
-  "engines": {
-    "node": ">=26 <27",
-    "bun": ">=1.3"
-  },
+  "type": "module",
   "scripts": {
     "dev": "bun run fetchRegions && astro dev",
     "start": "bun run dev",
     "build": "bun run fetchRegions && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "fetchRegions": "vite-node ./data/fetchRegions.ts && prettier ./data/regions.json --write",
-    "type-check": "astro check && tsc --skipLibCheck --noEmit",
-    "lint": "oxlint --fix src",
-    "format": "prettier --ignore-path .gitignore '{src,data}/**/*.+(ts|js|tsx|astro|mdx)' --write",
-    "check": "bun run type-check && bun run format && bun run lint",
+    "fetchRegions": "bun ./data/fetchRegions.ts && bun fmt ./data/regions.json",
+    "type-check": "astro check && bun check --no-script",
+    "lint": "bun lint --no-script --fix --fix-dangerously --deny-warnings .",
+    "format": "bun run --parallel format:*",
+    "check": "bun run --parallel type-check lint format",
     "updatePackages:major": "bunx taze major --includeLocked --maturity-period 5 --write && bun install",
     "updatePackages:minor": "bunx taze minor --includeLocked --maturity-period 5 --write && bun install",
-    "prepare": "husky"
+    "prepare": "husky",
+    "lint-check": "bun lint --no-script --deny-warnings .",
+    "format:bun": "bun fmt .",
+    "format:astro": "prettier --config prettier.astro.config.mjs --write 'src/**/*.astro'",
+    "format-check": "bun run --parallel format-check:*",
+    "format-check:bun": "bun fmt --check .",
+    "format-check:astro": "prettier --config prettier.astro.config.mjs --check 'src/**/*.astro'",
+    "check-ci": "bun run --parallel type-check lint-check format-check"
   },
   "dependencies": {
     "@alpinejs/collapse": "^3.17.5",
@@ -49,20 +52,20 @@
     "rehype-autolink-headings": "^7.1.0",
     "remark-toc": "^9.0.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
-    "vite-node": "^6.0.0"
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "eslint-plugin-astro": "^1.7.0",
-    "eslint-plugin-react-compiler": "^19.1.0-rc.2",
+    "@types/bun": "1.5.0",
+    "bun-types": "1.5.0",
     "husky": "^9.1.7",
     "oxc-transform-react": "^0.158.0",
-    "oxlint": "1.95.0",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^0.14.1",
-    "prettier-plugin-astro-organize-imports": "^0.4.14",
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-tailwindcss": "^0.8.1"
+  },
+  "engines": {
+    "bun": ">=1.5.0"
   },
   "trustedDependencies": [
     "@astrojs/language-server"
